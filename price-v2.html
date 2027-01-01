@@ -1294,7 +1294,7 @@ var PART_BY_NAME = {"여자 인중 or 앞턱 제모 1회":"w-injung","여자 인
       if (!c || c.visible === false) return;
       var id = String(c.id || '').trim();
       var name = String(c.name || '').trim();
-      if (name === '리포컷') name = '지방분해약침';
+      if (name === '리포컷' || id === 'diet' || name.indexOf('체형/지방') !== -1) name = '지방분해약침';
       if (!id || !name || catSeen[id]) return;
       if (hasHiddenWord(name) || hasHiddenWord(id)) return;
       catSeen[id] = true;
